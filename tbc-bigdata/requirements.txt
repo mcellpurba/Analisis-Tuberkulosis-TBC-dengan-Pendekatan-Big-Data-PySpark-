@@ -1,0 +1,9 @@
+# Diuji dengan Python 3.12, Java 21 (OpenJDK), PySpark 4.3
+pyspark>=4.0,<5
+pyarrow>=15
+pandas>=2.2
+numpy>=1.26
+matplotlib>=3.8
+seaborn>=0.13
+scikit-learn>=1.4      # hanya untuk PCA pada visualisasi klaster
+pytest>=8              # unit test

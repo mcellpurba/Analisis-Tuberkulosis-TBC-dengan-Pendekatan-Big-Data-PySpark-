@@ -1,0 +1,253 @@
+year,iso3,country,incidence_per_100k,mortality_per_100k,prevalence_per_100k,cdr_pct
+1990,BRN,Brunei Darussalam,64.0,3.0,80.0,87.0
+1991,BRN,Brunei Darussalam,70.0,3.0,94.0,
+1992,BRN,Brunei Darussalam,76.0,3.0,109.0,87.0
+1993,BRN,Brunei Darussalam,66.0,3.0,81.0,87.0
+1994,BRN,Brunei Darussalam,64.0,3.0,75.0,
+1995,BRN,Brunei Darussalam,63.0,3.0,70.0,
+1996,BRN,Brunei Darussalam,61.0,2.4,70.0,
+1997,BRN,Brunei Darussalam,59.0,4.9,72.0,87.0
+1998,BRN,Brunei Darussalam,76.0,1.3,94.0,
+1999,BRN,Brunei Darussalam,96.0,2.4,145.0,87.0
+2000,BRN,Brunei Darussalam,106.0,4.9,168.0,87.0
+2001,BRN,Brunei Darussalam,73.0,4.1,86.0,87.0
+2002,BRN,Brunei Darussalam,76.0,3.1,98.0,87.0
+2003,BRN,Brunei Darussalam,68.0,2.7,84.0,87.0
+2004,BRN,Brunei Darussalam,59.0,3.5,67.0,87.0
+2005,BRN,Brunei Darussalam,51.0,3.4,61.0,87.0
+2006,BRN,Brunei Darussalam,62.0,2.8,80.0,87.0
+2007,BRN,Brunei Darussalam,63.0,2.5,84.0,87.0
+2008,BRN,Brunei Darussalam,66.0,2.5,92.0,87.0
+2009,BRN,Brunei Darussalam,62.0,3.3,82.0,87.0
+2010,BRN,Brunei Darussalam,68.0,3.5,95.0,87.0
+2011,BRN,Brunei Darussalam,65.0,1.1,86.0,87.0
+2012,BRN,Brunei Darussalam,68.0,3.0,91.0,87.0
+2013,BRN,Brunei Darussalam,58.0,3.0,65.0,87.0
+1990,IDN,Indonesia,206.0,70.0,443.0,20.0
+1991,IDN,Indonesia,205.0,72.0,456.0,16.0
+1992,IDN,Indonesia,205.0,75.0,467.0,26.0
+1993,IDN,Indonesia,205.0,77.0,474.0,16.0
+1994,IDN,Indonesia,204.0,79.0,480.0,13.0
+1995,IDN,Indonesia,204.0,80.0,485.0,9.0
+1996,IDN,Indonesia,204.0,80.0,487.0,6.1
+1997,IDN,Indonesia,205.0,80.0,485.0,5.4
+1998,IDN,Indonesia,205.0,78.0,482.0,9.7
+1999,IDN,Indonesia,205.0,75.0,469.0,16.0
+2000,IDN,Indonesia,204.0,71.0,452.0,20.0
+2001,IDN,Indonesia,204.0,66.0,433.0,21.0
+2002,IDN,Indonesia,203.0,60.0,412.0,36.0
+2003,IDN,Indonesia,202.0,54.0,389.0,40.0
+2004,IDN,Indonesia,201.0,48.0,366.0,47.0
+2005,IDN,Indonesia,199.0,43.0,348.0,57.0
+2006,IDN,Indonesia,197.0,39.0,331.0,62.0
+2007,IDN,Indonesia,195.0,35.0,316.0,61.0
+2008,IDN,Indonesia,193.0,32.0,302.0,66.0
+2009,IDN,Indonesia,191.0,30.0,291.0,65.0
+2010,IDN,Indonesia,189.0,29.0,283.0,66.0
+2011,IDN,Indonesia,187.0,27.0,277.0,70.0
+2012,IDN,Indonesia,185.0,26.0,274.0,72.0
+2013,IDN,Indonesia,183.0,25.0,272.0,71.0
+1990,KHM,Cambodia,584.0,207.0,1667.0,12.0
+1991,KHM,Cambodia,581.0,202.0,1667.0,20.0
+1992,KHM,Cambodia,578.0,197.0,1667.0,29.0
+1993,KHM,Cambodia,576.0,193.0,1667.0,23.0
+1994,KHM,Cambodia,575.0,188.0,1667.0,25.0
+1995,KHM,Cambodia,576.0,185.0,1667.0,24.0
+1996,KHM,Cambodia,578.0,182.0,1667.0,23.0
+1997,KHM,Cambodia,580.0,180.0,1667.0,24.0
+1998,KHM,Cambodia,581.0,177.0,1667.0,25.0
+1999,KHM,Cambodia,580.0,172.0,1651.0,28.0
+2000,KHM,Cambodia,575.0,166.0,1619.0,27.0
+2001,KHM,Cambodia,567.0,157.0,1571.0,27.0
+2002,KHM,Cambodia,556.0,146.0,1511.0,35.0
+2003,KHM,Cambodia,542.0,135.0,1411.0,40.0
+2004,KHM,Cambodia,527.0,123.0,1318.0,44.0
+2005,KHM,Cambodia,511.0,112.0,1231.0,52.0
+2006,KHM,Cambodia,496.0,102.0,1150.0,52.0
+2007,KHM,Cambodia,480.0,94.0,1074.0,54.0
+2008,KHM,Cambodia,465.0,86.0,1003.0,60.0
+2009,KHM,Cambodia,450.0,79.0,937.0,62.0
+2010,KHM,Cambodia,436.0,74.0,875.0,65.0
+2011,KHM,Cambodia,423.0,70.0,817.0,62.0
+2012,KHM,Cambodia,411.0,68.0,764.0,66.0
+2013,KHM,Cambodia,400.0,66.0,715.0,62.0
+1990,LAO,Lao People's Democratic Republic,492.0,194.0,1491.0,8.7
+1991,LAO,Lao People's Democratic Republic,473.0,188.0,1437.0,9.4
+1992,LAO,Lao People's Democratic Republic,455.0,181.0,1385.0,4.9
+1993,LAO,Lao People's Democratic Republic,437.0,174.0,1326.0,10.0
+1994,LAO,Lao People's Democratic Republic,420.0,167.0,1275.0,5.7
+1995,LAO,Lao People's Democratic Republic,403.0,160.0,1224.0,4.2
+1996,LAO,Lao People's Democratic Republic,387.0,152.0,1170.0,7.5
+1997,LAO,Lao People's Democratic Republic,372.0,145.0,1115.0,10.0
+1998,LAO,Lao People's Democratic Republic,357.0,137.0,1063.0,12.0
+1999,LAO,Lao People's Democratic Republic,343.0,129.0,1011.0,13.0
+2000,LAO,Lao People's Democratic Republic,330.0,121.0,961.0,13.0
+2001,LAO,Lao People's Democratic Republic,317.0,114.0,912.0,14.0
+2002,LAO,Lao People's Democratic Republic,305.0,107.0,862.0,16.0
+2003,LAO,Lao People's Democratic Republic,293.0,100.0,824.0,17.0
+2004,LAO,Lao People's Democratic Republic,282.0,94.0,780.0,20.0
+2005,LAO,Lao People's Democratic Republic,270.0,88.0,737.0,24.0
+2006,LAO,Lao People's Democratic Republic,260.0,82.0,701.0,26.0
+2007,LAO,Lao People's Democratic Republic,249.0,77.0,663.0,27.0
+2008,LAO,Lao People's Democratic Republic,240.0,72.0,627.0,28.0
+2009,LAO,Lao People's Democratic Republic,230.0,68.0,596.0,27.0
+2010,LAO,Lao People's Democratic Republic,221.0,64.0,565.0,29.0
+2011,LAO,Lao People's Democratic Republic,213.0,60.0,540.0,31.0
+2012,LAO,Lao People's Democratic Republic,204.0,56.0,514.0,30.0
+2013,LAO,Lao People's Democratic Republic,197.0,53.0,488.0,31.0
+1990,MMR,Myanmar,395.0,154.0,894.0,7.5
+1991,MMR,Myanmar,396.0,154.0,894.0,8.8
+1992,MMR,Myanmar,397.0,154.0,890.0,9.9
+1993,MMR,Myanmar,399.0,155.0,889.0,11.0
+1994,MMR,Myanmar,402.0,155.0,887.0,8.7
+1995,MMR,Myanmar,404.0,154.0,881.0,9.9
+1996,MMR,Myanmar,407.0,153.0,876.0,12.0
+1997,MMR,Myanmar,409.0,151.0,872.0,9.0
+1998,MMR,Myanmar,410.0,148.0,864.0,7.6
+1999,MMR,Myanmar,411.0,143.0,857.0,10.0
+2000,MMR,Myanmar,411.0,135.0,831.0,15.0
+2001,MMR,Myanmar,411.0,126.0,794.0,21.0
+2002,MMR,Myanmar,410.0,115.0,760.0,28.0
+2003,MMR,Myanmar,408.0,103.0,718.0,37.0
+2004,MMR,Myanmar,406.0,92.0,677.0,48.0
+2005,MMR,Myanmar,403.0,82.0,647.0,53.0
+2006,MMR,Myanmar,400.0,73.0,616.0,61.0
+2007,MMR,Myanmar,396.0,67.0,589.0,64.0
+2008,MMR,Myanmar,392.0,61.0,564.0,62.0
+2009,MMR,Myanmar,388.0,57.0,544.0,64.0
+2010,MMR,Myanmar,384.0,54.0,525.0,66.0
+2011,MMR,Myanmar,380.0,52.0,506.0,69.0
+2012,MMR,Myanmar,376.0,50.0,489.0,71.0
+2013,MMR,Myanmar,373.0,49.0,473.0,68.0
+1990,MYS,Malaysia,79.0,6.6,110.0,82.0
+1991,MYS,Malaysia,76.0,6.6,105.0,77.0
+1992,MYS,Malaysia,75.0,6.6,101.0,79.0
+1993,MYS,Malaysia,74.0,6.6,99.0,84.0
+1994,MYS,Malaysia,74.0,6.6,97.0,79.0
+1995,MYS,Malaysia,74.0,6.6,98.0,77.0
+1996,MYS,Malaysia,75.0,6.6,99.0,79.0
+1997,MYS,Malaysia,77.0,6.6,102.0,81.0
+1998,MYS,Malaysia,78.0,6.7,104.0,81.0
+1999,MYS,Malaysia,79.0,6.8,106.0,83.0
+2000,MYS,Malaysia,79.0,6.9,107.0,81.0
+2001,MYS,Malaysia,79.0,7.5,105.0,79.0
+2002,MYS,Malaysia,78.0,6.7,102.0,76.0
+2003,MYS,Malaysia,77.0,6.4,99.0,82.0
+2004,MYS,Malaysia,75.0,6.0,96.0,78.0
+2005,MYS,Malaysia,75.0,5.8,94.0,80.0
+2006,MYS,Malaysia,75.0,6.1,93.0,82.0
+2007,MYS,Malaysia,75.0,6.0,93.0,80.0
+2008,MYS,Malaysia,77.0,5.8,95.0,82.0
+2009,MYS,Malaysia,79.0,5.8,100.0,79.0
+2010,MYS,Malaysia,83.0,5.8,106.0,79.0
+2011,MYS,Malaysia,88.0,5.8,114.0,78.0
+2012,MYS,Malaysia,94.0,5.8,123.0,80.0
+2013,MYS,Malaysia,99.0,5.8,131.0,79.0
+1990,PHL,Philippines,441.0,55.0,1003.0,120.0
+1991,PHL,Philippines,433.0,54.0,987.0,75.0
+1992,PHL,Philippines,425.0,52.0,968.0,85.0
+1993,PHL,Philippines,418.0,52.0,948.0,64.0
+1994,PHL,Philippines,410.0,51.0,927.0,64.0
+1995,PHL,Philippines,403.0,50.0,904.0,42.0
+1996,PHL,Philippines,396.0,48.0,880.0,59.0
+1997,PHL,Philippines,389.0,42.0,855.0,69.0
+1998,PHL,Philippines,382.0,43.0,829.0,57.0
+1999,PHL,Philippines,375.0,45.0,803.0,51.0
+2000,PHL,Philippines,368.0,40.0,775.0,42.0
+2001,PHL,Philippines,362.0,39.0,748.0,37.0
+2002,PHL,Philippines,355.0,40.0,719.0,41.0
+2003,PHL,Philippines,349.0,38.0,691.0,46.0
+2004,PHL,Philippines,343.0,36.0,662.0,45.0
+2005,PHL,Philippines,337.0,35.0,633.0,47.0
+2006,PHL,Philippines,331.0,34.0,605.0,51.0
+2007,PHL,Philippines,325.0,33.0,576.0,49.0
+2008,PHL,Philippines,319.0,31.0,548.0,48.0
+2009,PHL,Philippines,314.0,31.0,520.0,51.0
+2010,PHL,Philippines,308.0,30.0,502.0,58.0
+2011,PHL,Philippines,303.0,29.0,484.0,68.0
+2012,PHL,Philippines,297.0,28.0,461.0,75.0
+2013,PHL,Philippines,292.0,27.0,438.0,80.0
+1990,SGP,Singapore,63.0,4.0,82.0,83.0
+1991,SGP,Singapore,63.0,3.2,81.0,94.0
+1992,SGP,Singapore,64.0,3.0,81.0,88.0
+1993,SGP,Singapore,64.0,3.6,81.0,87.0
+1994,SGP,Singapore,64.0,3.2,81.0,78.0
+1995,SGP,Singapore,63.0,3.6,81.0,86.0
+1996,SGP,Singapore,62.0,4.0,80.0,88.0
+1997,SGP,Singapore,60.0,3.5,77.0,90.0
+1998,SGP,Singapore,58.0,4.0,74.0,98.0
+1999,SGP,Singapore,55.0,3.1,70.0,86.0
+2000,SGP,Singapore,52.0,3.2,66.0,85.0
+2001,SGP,Singapore,48.0,2.9,61.0,80.0
+2002,SGP,Singapore,44.0,2.6,56.0,83.0
+2003,SGP,Singapore,40.0,2.3,51.0,92.0
+2004,SGP,Singapore,37.0,2.2,47.0,87.0
+2005,SGP,Singapore,35.0,1.8,43.0,87.0
+2006,SGP,Singapore,34.0,1.7,42.0,85.0
+2007,SGP,Singapore,33.0,2.2,41.0,86.0
+2008,SGP,Singapore,34.0,2.1,42.0,95.0
+2009,SGP,Singapore,35.0,1.8,44.0,87.0
+2010,SGP,Singapore,38.0,1.9,47.0,82.0
+2011,SGP,Singapore,41.0,1.7,51.0,78.0
+2012,SGP,Singapore,44.0,1.7,56.0,99.0
+2013,SGP,Singapore,47.0,1.7,59.0,85.0
+1990,THA,Thailand,138.0,19.0,211.0,60.0
+1991,THA,Thailand,134.0,18.0,208.0,57.0
+1992,THA,Thailand,130.0,17.0,202.0,64.0
+1993,THA,Thailand,127.0,15.0,198.0,67.0
+1994,THA,Thailand,127.0,14.0,199.0,65.0
+1995,THA,Thailand,129.0,15.0,204.0,60.0
+1996,THA,Thailand,136.0,17.0,216.0,49.0
+1997,THA,Thailand,144.0,14.0,234.0,35.0
+1998,THA,Thailand,154.0,16.0,252.0,17.0
+1999,THA,Thailand,163.0,21.0,264.0,29.0
+2000,THA,Thailand,169.0,24.0,270.0,32.0
+2001,THA,Thailand,171.0,23.0,270.0,46.0
+2002,THA,Thailand,171.0,23.0,264.0,46.0
+2003,THA,Thailand,168.0,22.0,254.0,50.0
+2004,THA,Thailand,163.0,22.0,241.0,52.0
+2005,THA,Thailand,157.0,18.0,230.0,56.0
+2006,THA,Thailand,150.0,15.0,217.0,58.0
+2007,THA,Thailand,144.0,15.0,202.0,58.0
+2008,THA,Thailand,137.0,14.0,187.0,61.0
+2009,THA,Thailand,132.0,14.0,174.0,73.0
+2010,THA,Thailand,127.0,13.0,164.0,80.0
+2011,THA,Thailand,123.0,13.0,156.0,80.0
+2012,THA,Thailand,121.0,12.0,151.0,75.0
+2013,THA,Thailand,119.0,12.0,149.0,80.0
+2002,TLS,Timor-Leste,498.0,89.0,809.0,62.0
+2003,TLS,Timor-Leste,498.0,76.0,762.0,69.0
+2004,TLS,Timor-Leste,498.0,70.0,741.0,77.0
+2005,TLS,Timor-Leste,498.0,69.0,739.0,76.0
+2006,TLS,Timor-Leste,498.0,77.0,766.0,71.0
+2007,TLS,Timor-Leste,498.0,84.0,789.0,63.0
+2008,TLS,Timor-Leste,498.0,73.0,751.0,63.0
+2009,TLS,Timor-Leste,498.0,54.0,687.0,90.0
+2010,TLS,Timor-Leste,498.0,49.0,669.0,
+2011,TLS,Timor-Leste,498.0,53.0,683.0,80.0
+2012,TLS,Timor-Leste,498.0,66.0,727.0,69.0
+2013,TLS,Timor-Leste,498.0,87.0,802.0,67.0
+1990,VNM,Viet Nam,251.0,52.0,560.0,29.0
+1991,VNM,Viet Nam,244.0,50.0,539.0,35.0
+1992,VNM,Viet Nam,238.0,48.0,518.0,33.0
+1993,VNM,Viet Nam,231.0,46.0,495.0,31.0
+1994,VNM,Viet Nam,225.0,44.0,472.0,31.0
+1995,VNM,Viet Nam,219.0,42.0,450.0,33.0
+1996,VNM,Viet Nam,214.0,40.0,430.0,45.0
+1997,VNM,Viet Nam,209.0,38.0,408.0,48.0
+1998,VNM,Viet Nam,205.0,37.0,389.0,54.0
+1999,VNM,Viet Nam,201.0,35.0,368.0,55.0
+2000,VNM,Viet Nam,197.0,33.0,350.0,56.0
+2001,VNM,Viet Nam,192.0,32.0,334.0,58.0
+2002,VNM,Viet Nam,189.0,31.0,322.0,61.0
+2003,VNM,Viet Nam,185.0,29.0,311.0,60.0
+2004,VNM,Viet Nam,181.0,28.0,299.0,65.0
+2005,VNM,Viet Nam,176.0,27.0,287.0,63.0
+2006,VNM,Viet Nam,172.0,26.0,277.0,66.0
+2007,VNM,Viet Nam,168.0,25.0,266.0,67.0
+2008,VNM,Viet Nam,164.0,24.0,255.0,68.0
+2009,VNM,Viet Nam,159.0,23.0,245.0,69.0
+2010,VNM,Viet Nam,155.0,22.0,234.0,71.0
+2011,VNM,Viet Nam,151.0,21.0,225.0,73.0
+2012,VNM,Viet Nam,147.0,20.0,217.0,76.0
+2013,VNM,Viet Nam,144.0,19.0,209.0,76.0

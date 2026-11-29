@@ -1,0 +1,23 @@
+{
+  "notifications": {
+    "file": "tb_notifications.csv",
+    "url": "https://raw.githubusercontent.com/Elvis-1104/Tuberculosis_Analysis_2013-2024/main/raw_data/cases.csv",
+    "bytes": 3005318,
+    "sha256": "59decc12d4b544863da686fa21ad83de62d208cc41919cbff083398fb1d85dc1",
+    "retrieved_utc": "2026-11-14T11:36:22+00:00"
+  },
+  "outcomes": {
+    "file": "tb_outcomes.csv",
+    "url": "https://raw.githubusercontent.com/Elvis-1104/Tuberculosis_Analysis_2013-2024/main/raw_data/treatments.csv",
+    "bytes": 957609,
+    "sha256": "8195082c2425a7255103f9b3634bc1b6fa8892b82dea245cb3feea03865aa422",
+    "retrieved_utc": "2026-11-14T11:36:22+00:00"
+  },
+  "burden": {
+    "file": "tb_burden_1990_2013.csv",
+    "url": "https://raw.githubusercontent.com/The-Vheed/African-Tuberculosis-Data-Analysis/main/tb-burden-country.csv",
+    "bytes": 1003544,
+    "sha256": "38d09012cfafe6555d779d0f7227bad64484f24c4a67e9f6b718317f22372e54",
+    "retrieved_utc": "2026-11-14T11:36:23+00:00"
+  }
+}

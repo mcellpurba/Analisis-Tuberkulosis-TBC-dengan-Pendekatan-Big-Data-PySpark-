@@ -1,0 +1,180 @@
+iso3,country,who_region
+AZE,Azerbaijan,EUR
+BOL,Bolivia (Plurinational State of),AMR
+CHL,Chile,AMR
+CRI,Costa Rica,AMR
+IND,India,SEA
+JOR,Jordan,EMR
+KAZ,Kazakhstan,EUR
+KEN,Kenya,AFR
+MWI,Malawi,AFR
+MHL,Marshall Islands,WPR
+NZL,New Zealand,WPR
+PRT,Portugal,EUR
+SDN,Sudan,EMR
+SYR,Syrian Arab Republic,EMR
+URY,Uruguay,AMR
+PLW,Palau,WPR
+TUR,Türkiye,EUR
+CUB,Cuba,AMR
+LAO,Lao People's Democratic Republic,WPR
+GRC,Greece,EUR
+KGZ,Kyrgyzstan,EUR
+DZA,Algeria,AFR
+AUS,Australia,WPR
+MAC,"China, Macao SAR",WPR
+ETH,Ethiopia,AFR
+FJI,Fiji,WPR
+GAB,Gabon,AFR
+DEU,Germany,EUR
+GNB,Guinea-Bissau,AFR
+GUY,Guyana,AMR
+HTI,Haiti,AMR
+MLI,Mali,AFR
+NAM,Namibia,AFR
+OMN,Oman,EMR
+PRY,Paraguay,AMR
+LCA,Saint Lucia,AMR
+WSM,Samoa,WPR
+LKA,Sri Lanka,SEA
+CHE,Switzerland,EUR
+TJK,Tajikistan,EUR
+TLS,Timor-Leste,SEA
+YEM,Yemen,EMR
+ARG,Argentina,AMR
+NGA,Nigeria,AFR
+MDA,Republic of Moldova,EUR
+GEO,Georgia,EUR
+GMB,Gambia,AFR
+AND,Andorra,EUR
+BLZ,Belize,AMR
+BMU,Bermuda,AMR
+BWA,Botswana,AFR
+BGR,Bulgaria,EUR
+HRV,Croatia,EUR
+MDV,Maldives,SEA
+MLT,Malta,EUR
+MUS,Mauritius,AFR
+PHL,Philippines,WPR
+POL,Poland,EUR
+THA,Thailand,SEA
+UZB,Uzbekistan,EUR
+FIN,Finland,EUR
+GIN,Guinea,AFR
+HND,Honduras,AMR
+SAU,Saudi Arabia,EMR
+CZE,Czechia,EUR
+BLR,Belarus,EUR
+CAF,Central African Republic,AFR
+COK,Cook Islands,WPR
+DNK,Denmark,EUR
+ERI,Eritrea,AFR
+EST,Estonia,EUR
+SWZ,Eswatini,AFR
+LBN,Lebanon,EMR
+MEX,Mexico,AMR
+MNG,Mongolia,WPR
+PER,Peru,AMR
+RWA,Rwanda,AFR
+SVN,Slovenia,EUR
+BFA,Burkina Faso,AFR
+HKG,"China, Hong Kong SAR",WPR
+MNP,Northern Mariana Islands,WPR
+SLE,Sierra Leone,AFR
+SSD,South Sudan,AFR
+LBY,Libya,EMR
+ABW,Aruba,AMR
+BEN,Benin,AFR
+KHM,Cambodia,WPR
+TCD,Chad,AFR
+EGY,Egypt,EMR
+FRA,France,EUR
+GRL,Greenland,EUR
+GUM,Guam,WPR
+ISL,Iceland,EUR
+IRN,Iran (Islamic Republic of),EMR
+IRQ,Iraq,EMR
+JAM,Jamaica,AMR
+MNE,Montenegro,EUR
+NLD,Netherlands (Kingdom of the),EUR
+PAN,Panama,AMR
+SYC,Seychelles,AFR
+SXM,Sint Maarten (Dutch part),AMR
+SVK,Slovakia,EUR
+SOM,Somalia,EMR
+SUR,Suriname,AMR
+TTO,Trinidad and Tobago,AMR
+UKR,Ukraine,EUR
+ARE,United Arab Emirates,EMR
+VNM,Viet Nam,WPR
+AGO,Angola,AFR
+CAN,Canada,AMR
+MMR,Myanmar,SEA
+NOR,Norway,EUR
+ZMB,Zambia,AFR
+LTU,Lithuania,EUR
+AUT,Austria,EUR
+BTN,Bhutan,SEA
+BDI,Burundi,AFR
+CPV,Cabo Verde,AFR
+CMR,Cameroon,AFR
+CIV,Côte d'Ivoire,AFR
+CYP,Cyprus,EUR
+SLV,El Salvador,AMR
+GHA,Ghana,AFR
+JPN,Japan,WPR
+NPL,Nepal,SEA
+PAK,Pakistan,EMR
+STP,Sao Tome and Principe,AFR
+SLB,Solomon Islands,WPR
+ZAF,South Africa,AFR
+VEN,Venezuela (Bolivarian Republic of),AMR
+BRA,Brazil,AMR
+LSO,Lesotho,AFR
+ESP,Spain,EUR
+TON,Tonga,WPR
+AFG,Afghanistan,EMR
+ARM,Armenia,EUR
+BHS,Bahamas,AMR
+BGD,Bangladesh,SEA
+BEL,Belgium,EUR
+BIH,Bosnia and Herzegovina,EUR
+COL,Colombia,AMR
+COG,Congo,AFR
+DOM,Dominican Republic,AMR
+ECU,Ecuador,AMR
+IRL,Ireland,EUR
+ISR,Israel,EUR
+LBR,Liberia,AFR
+NER,Niger,AFR
+MKD,North Macedonia,EUR
+PNG,Papua New Guinea,WPR
+RUS,Russian Federation,EUR
+SRB,Serbia,EUR
+ALB,Albania,EUR
+BRN,Brunei Darussalam,WPR
+CHN,China,WPR
+PRK,Democratic People's Republic of Korea,SEA
+COD,Democratic Republic of the Congo,AFR
+GTM,Guatemala,AMR
+HUN,Hungary,EUR
+IDN,Indonesia,WPR
+KIR,Kiribati,WPR
+KWT,Kuwait,EMR
+MDG,Madagascar,AFR
+MYS,Malaysia,WPR
+MAR,Morocco,EMR
+MOZ,Mozambique,AFR
+KOR,Republic of Korea,WPR
+ROU,Romania,EUR
+SEN,Senegal,AFR
+SGP,Singapore,WPR
+SWE,Sweden,EUR
+TGO,Togo,AFR
+TKM,Turkmenistan,EUR
+UGA,Uganda,AFR
+GBR,United Kingdom of Great Britain and Northern Ireland,EUR
+TZA,United Republic of Tanzania,AFR
+VUT,Vanuatu,WPR
+LUX,Luxembourg,EUR
+ZWE,Zimbabwe,AFR

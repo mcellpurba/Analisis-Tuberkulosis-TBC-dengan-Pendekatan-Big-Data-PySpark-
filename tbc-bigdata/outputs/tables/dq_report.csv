@@ -1,0 +1,15 @@
+check,table,n_rows,n_violations,pct,severity,note
+duplikat kunci,fact_notifications,9567,0,0.0,error,"kunci unik = ['iso3', 'year']"
+duplikat kunci,fact_outcomes,6158,0,0.0,error,"kunci unik = ['iso3', 'year', 'cohort']"
+duplikat kunci,fact_burden,5120,0,0.0,error,"kunci unik = ['iso3', 'year']"
+duplikat kunci,fact_notif_agesex,32756,0,0.0,error,"kunci unik = ['iso3', 'year', 'sex', 'age_band']"
+nilai negatif,fact_notifications,9567,0,0.0,error,jumlah kasus tidak boleh negatif
+sukses > kohort,fact_outcomes,6158,0,0.0,error,jumlah sembuh+lengkap tidak boleh melebihi ukuran kohort
+jumlah hasil > kohort,fact_outcomes,6158,0,0.0,error,sukses+gagal+meninggal+putus > kohort = tidak mungkin
+kohort = 0 (dibuang),fact_outcomes,6158,61,0.991,info,baris tanpa kohort tidak dipakai
+HIV diuji > kasus dinotifikasi,fact_notifications,1812,49,2.704,warning,rasio dibatasi maks. 100% di gold
+HIV positif > diuji,fact_notifications,1839,0,0.0,error,tidak mungkin
+rasio kasus usia-sex / total notifikasi (P10|P50|P90),fact_notif_agesex,2367,145,6.126,warning,P10=0.98 P50=1.00 P90=1.00; di luar 80-105% = usia tak diketahui/tak dilaporkan
+wilayah WHO beda antar-vintage (file estimasi vs notifikasi),dim_country,217,1,0.461,warning,negara: IDN (SEA->WPR). Dipakai: wilayah dari file notifikasi (terbaru)
+patahan definisi 2013 (new_sp -> newrel),bronze.notifications,9567,3902,40.786,info,analisis memakai tahun >= 2013 agar definisi konsisten
+30 negara notifikasi terbesar (2023) tanpa data 2024,fact_notifications,30,0,0.0,warning,total global tahun terbaru bisa under-estimate; lihat panel seimbang di gold
